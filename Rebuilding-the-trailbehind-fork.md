@@ -26,7 +26,7 @@ offline_database.cpp change call to evict() to not take an argument in setMaximu
 
 `git pull origin fix/handle-403s`
 
-`git pull origin feature/prioritythead'
+`git pull origin feature/prioritythead`
 
 make sure this change is in place https://github.com/trailbehind/mapbox-gl-native/commit/eb69ae343015b7643708e93d6303ae901953feb5
 
