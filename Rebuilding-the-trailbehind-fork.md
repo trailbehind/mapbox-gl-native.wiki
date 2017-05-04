@@ -30,3 +30,5 @@ offline_database.cpp change call to evict() to not take an argument in setMaximu
 
 make sure this change is in place https://github.com/trailbehind/mapbox-gl-native/commit/eb69ae343015b7643708e93d6303ae901953feb5
 
+`git pull origin feature/fetchtile`
+
