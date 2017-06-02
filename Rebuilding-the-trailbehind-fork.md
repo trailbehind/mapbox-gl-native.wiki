@@ -33,3 +33,6 @@ make sure this change is in place https://github.com/trailbehind/mapbox-gl-nativ
 `git pull origin feature/fetchtile`
 
 `git pull origin fix/thetilesarenevercoming`
+
+`git pull origin fix/computersourceleak`
+`git pull origin fixes-5-23`
