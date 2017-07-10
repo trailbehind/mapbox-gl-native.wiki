@@ -10,6 +10,4 @@ git pull origin prioritythread-07-10
 
 git pull origin fetchtile-07-10
 
-git cherry-pick 8d2b171e8a25afff6234b844ecd9b734490b5c2d
-
 ```
