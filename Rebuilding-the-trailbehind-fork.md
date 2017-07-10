@@ -1,38 +1,15 @@
-`git pull origin feature/custom-vector-source`
+'''
+git pull origin custom-vector-source-merge-master-7-7-2017
+git pull origin setcachesize
+git pull origin download-tile-lists
+git pull origin eviction
 
-`mkdir include/mbgl/tile`
+git pull origin handle403s
 
-`mv src/mbgl/tile/tile_id.hpp include/mbgl/tile/tile_id.hpp`
+git pull origin prioritythread-07-10
 
-in custom_vector_source_impl make function optional and public
+git pull origin fetchtile-07-10
 
-```
-optional<Range<uint8_t>> getZoomRange() const final;
+git cherry-pick 8d2b171e8a25afff6234b844ecd9b734490b5c2d
 
-optional<Range<uint8_t>> CustomVectorSource::Impl::getZoomRange() const {
-
-  return {{ options.minzoom, options.maxzoom }};
-
-}
-```
-
-`git pull origin setcachesize`
-
-`git pull origin download-tile-lists`
-
-`git pull origin eviction`
-
-offline_database.cpp change call to evict() to not take an argument in setMaximumCacheSize
-
-`git pull origin fix/handle-403s`
-
-`git pull origin feature/prioritythead`
-
-make sure this change is in place https://github.com/trailbehind/mapbox-gl-native/commit/eb69ae343015b7643708e93d6303ae901953feb5
-
-`git pull origin feature/fetchtile`
-
-`git pull origin fix/thetilesarenevercoming`
-
-`git pull origin fix/computersourceleak`
-`git pull origin fixes-5-23`
+'''
