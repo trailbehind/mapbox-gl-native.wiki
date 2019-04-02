@@ -29,6 +29,10 @@ git merge 4.x-offlinetiles
 resolve merge conflict
 
 git merge dont-overzoom-custom-source
-#always use vendored optional, fixes build error with xcode 10.2
+
+# always use vendored optional, fixes build error with xcode 10.2
 git cherry-pick 3b5986e0092a3e909f2621699f67961aacd0cb8e
+
+# fix error about type in a loop
+git cherry-pick 8faee2554692ae13da5fbb68d3eef2ebb09a0c86
 ```
