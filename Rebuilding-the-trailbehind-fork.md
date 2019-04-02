@@ -24,4 +24,9 @@ git cherry-pick d45fa43e6e99a9db73ffc9dd7452b60337e717e6
 #4.x-gaia-set-cache-size
 git cherry-pick b3cc1c29a0673a411777f00297687398e37c0732
 git cherry-pick 4.x-gaia-offline-mode
+
+git merge 4.x-offlinetiles
+resolve merge conflict
+
+git merge dont-overzoom-custom-source
 ```
