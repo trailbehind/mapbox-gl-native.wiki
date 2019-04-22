@@ -46,5 +46,6 @@ git cherry-pick d45fa43e6e99a9db73ffc9dd7452b60337e717e6 # tb/4.x-gaia-403-as-40
 git cherry-pick b3cc1c29a0673a411777f00297687398e37c0732 # tb/4.x-gaia-set-cache-size
 git cherry-pick 32d21e6e97b6e96b15c1d112385c9f5c41a5d478 # tb/4.x-gaia-offline-mode
 git cherry-pick dcd9c67000e3bf54f9fc05551ebe80cb84e62e3d # tb/dont-overzoom-custom-source
-#TODO: merge 4.x-offlinetiles
+git merge tb/4.x-offlinetiles
+# Resolve 50+ merge conflicts in ~20 files.
 ```
